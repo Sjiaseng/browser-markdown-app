@@ -19,7 +19,7 @@ files in a clean, three-panel interface, providing a seamless writing experience
 for organizing and writing Markdown notes directly in their browser.
 
 ## 2. Justification of Tools
-Next.js (TypeScript): A React-based framework that are able to handle the frontend UI, backend APIs while supporting the browser-stored data requirements under monolithic architecture which greatly fit the needs of the selected project.
+a. Next.js (TypeScript): A React-based framework that are able to handle the frontend UI, backend APIs while supporting the browser-stored data requirements under monolithic architecture which greatly fit the needs of the selected project.
 
 b. v0 (LLM): A LLM which greatly support the UI construction under Next.js while able to effectively managing the browser-stored data making it compatible with selected project. Aside, sufficient free credits are provided which aid to decrease the budget of the software development. 
 
@@ -32,6 +32,8 @@ d. react-markdown: Renders Markdown content in React for the live preview panel.
 e. next-themes: Provides dark/light theme toggling support.
 
 f. react-resizable-panels: Enables draggable resizing of the three-panel layout.
+
+g. vercel: A cloud platform for frontend and full-stack developers to deploy web applications quickly and easily through cli with support on Next.js framework.
 
 ## 3. High Level Approach
 **My strategy include both single prompt and chain of prompts.**
