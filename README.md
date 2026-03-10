@@ -118,8 +118,6 @@ Problem:
 The changes effectively resolve the hydration error. However, the inclusion of confirmation dialogue upon deletion is removed. Do ensure that the component are able to function without hydration error, while including the deletion dialogue upon delete button is initiated on the selected file.
 ```
 
-Prompt and Result History: <a>https://v0.app/chat/markdown-notebook-app-mHDjd2vhgJZ?ref=RU4VT1</a>
-
 ## 5. Instructions
 
 ### Pre-requisite
